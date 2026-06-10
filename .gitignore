@@ -1,0 +1,48 @@
+# Claude Code local settings — never commit
+.claude/
+
+# Temporary work files
+temp/
+tmp/
+
+# Environment and secrets
+.env
+.env.*
+*.env
+secrets.*
+*secret*
+*credential*
+*credentials*
+*password*
+*apikey*
+*api_key*
+*token*
+
+# Private business documents
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.docx
+*.doc
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (if ever added)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build output (if ever added)
+dist/
+build/
+.cache/
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
